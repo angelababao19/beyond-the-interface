@@ -1,0 +1,12 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:#080812;color:#F8F7FF;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+:focus-visible{outline:2px solid #FF3CAC;outline-offset:3px;border-radius:6px}
+@layer components{.glass{@apply bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-2xl}
+.grad{background-image:linear-gradient(90deg,#FF3CAC,#9D4EDD,#4361EE)}
+.grad-text{@apply grad bg-clip-text text-transparent}
+.glow{box-shadow:0 0 28px -6px rgba(255,60,172,.55)}}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(30px,-20px,0)}}
+.orb{animation:drift 14s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.orb{animation:none}html{scroll-behavior:auto}}
+.noscrollbar::-webkit-scrollbar{display:none}

@@ -1,0 +1,1 @@
+module.exports={content:["./src/**/*.{js,jsx}"],theme:{extend:{colors:{bg:"#080812",bg2:"#111020",card:"#171529",pink:"#FF3CAC",purple:"#9D4EDD",blue:"#4361EE",ink:"#F8F7FF",mute:"#AAA7BE"},fontFamily:{display:["Trebuchet MS","Segoe UI","system-ui","sans-serif"]}}},plugins:[]};
