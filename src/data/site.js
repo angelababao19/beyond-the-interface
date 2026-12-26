@@ -1,7 +1,7 @@
 export const site = {
   name: "BEYOND THE INTERFACE",
   tagline: "Exploring Technology. Building Possibilities. Documenting Growth.",
-  url: "https://beyond-the-interface.vercel.app", // [REPLACE] after deploying
+  url: "https://angelababao.vercel.app/",
   owner: "Angela Babao",
   title: "Aspiring Fullstack Developer",
   profileImage: "/images/profile/a.png", 
